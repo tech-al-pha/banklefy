@@ -304,7 +304,7 @@ const buildStructuredData = (route) => {
       "@id": `${siteUrl}/#organization`,
       name: "Banklefy",
       url: siteUrl,
-      logo: `${siteUrl}/favicon.svg`,
+      logo: `${siteUrl}/favicon.png`,
     },
     {
       "@context": "https://schema.org",
