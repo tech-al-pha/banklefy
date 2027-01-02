@@ -15,6 +15,7 @@ import { LuxuryCursor } from "@/components/LuxuryCursor";
 import { SEOManager } from "@/components/SEOManager";
 import { CentennialBonusDialog } from "@/components/CentennialBonusDialog";
 import { SpeedInsights } from "@vercel/speed-insights/react";
+import { Analytics } from "@vercel/analytics/react";
 
 const Auth = lazyWithRetry(() => import("./pages/Auth"));
 const Index = lazyWithRetry(() => import("./pages/Index"));
@@ -66,6 +67,7 @@ const AppRoutes = () => {
     <ErrorBoundary resetKey={location.pathname}>
       <SEOManager />
       <SpeedInsights />
+      <Analytics />
 
       <Suspense
         fallback={
