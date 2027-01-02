@@ -489,8 +489,6 @@ const getAllowedOrigin = (requestOrigin: string | null): string => {
     'https://www.banklefy.site',
     'https://banklefy.site',
     'https://banklefy.lovable.app',
-    'https://www.banklefy.site',
-    'https://banklefy.site',
     'http://localhost:8080',
     'http://localhost:5173',
     'http://localhost:3000',
